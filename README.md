@@ -26,3 +26,7 @@ The public repository excludes names and relationships of living family members,
 [THE anonymous FAMILY](https://simple-minds-studios.github.io/the-anonymous-family/) · Brad Devowe · a separate family archive with its own research boundaries.
 
 © 2026 Simple Minds Studios. No license is granted for private family source materials.
+
+## Studio website
+
+[Simple Minds Studios](https://simplemindsstudios.com/)
